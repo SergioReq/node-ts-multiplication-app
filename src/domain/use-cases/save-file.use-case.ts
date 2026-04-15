@@ -21,7 +21,7 @@ export class SaveFile implements SaveFileUseCase {
 
     execute({ 
         fileContent,
-        fileDestination = 'outputs',
+        fileDestination = `outputs/${Date.now()}`,
         fileName = 'multiplication-table.txt'
      }: SaveFileOptions): boolean {
 

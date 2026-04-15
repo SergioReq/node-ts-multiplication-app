@@ -1,7 +1,7 @@
 {
   // Visit https://aka.ms/tsconfig to read more about this file
-  "exclude": ["node_modules"],
-  "include": ["src/**/*"],
+  "exclude": ["node_modules" , "dist"],
+  "include": ["src/**/*", "tests", "jest.setup.ts"],
   "compilerOptions": {
     // File Layout
     "rootDir": "src",
@@ -13,7 +13,7 @@
     "target": "esnext",
     // For nodejs:
     // "lib": ["esnext"],
-    "types": ["node"],
+    "types": ["node" , "jest"],
     // and npm install -D @types/node
 
     // Other Outputs
@@ -24,6 +24,8 @@
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
+    "allowImportingTsExtensions": true,
+    "emitDeclarationOnly": true,
 
     // Style Options
     // "noImplicitReturns": true,
@@ -36,7 +38,7 @@
     // Recommended Options
     "strict": true,
     "jsx": "react-jsx",
-    "verbatimModuleSyntax": true,
+    "verbatimModuleSyntax": false,
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
