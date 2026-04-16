@@ -21,14 +21,14 @@ export class SaveFile implements SaveFileUseCase {
 
     execute({ 
         fileContent,
-        fileDestination = `outputs/${Date.now()}`,
-        fileName = 'multiplication-table.txt'
+        fileDestination = `outputs`,
+        fileName = 'table'
      }: SaveFileOptions): boolean {
 
         try {
               
         fs.mkdirSync(fileDestination, { recursive: true });
-        fs.writeFileSync(`${fileDestination}/${fileName}`, fileContent);
+        fs.writeFileSync(`${fileDestination}/${fileName}.txt`, fileContent);
         console.log(`Archivo ${fileName} creado!`);
         return true;
 

@@ -24,7 +24,7 @@ export const yarg = yargs(hideBin(process.argv ))
     .option('n', {
         alias: 'name',
         type: 'string', 
-        default: `multiplication-table-${ Date.now() }.txt`,
+        default: `multiplication-table`,
         describe: 'Nombre del archivo de salida'
     })
     .option('d', {
